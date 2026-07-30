@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "tfs04",
+  "version-string": "0.4",
+  "dependencies": [
+    "boost",
+    "gmp",
+    "libmariadb",
+    "libxml2",
+    "lua",
+    "openssl",
+    "zlib"
+  ]
+}
