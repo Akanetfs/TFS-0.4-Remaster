@@ -1,0 +1,15 @@
+#include "..\src\guiresource.h"
+
+MAINICON ICON "TheForgottenServer.ico"
+
+IDR_PNG_MAINWINDOW RCDATA "gui\\MainWindow.png"
+IDR_PNG_PANEL       RCDATA "gui\\panel.png"
+IDR_PNG_PANELINFO   RCDATA "gui\\panel_info.png"
+IDR_PNG_BOTON        RCDATA "gui\\boton.png"
+IDR_PNG_SCROLLBAR        RCDATA "gui\\scrollbar_1.png"
+IDR_PNG_BOTON_HOVER       RCDATA "gui\\hover.png"
+IDR_PNG_BOTON_PRESSED       RCDATA "gui\\pressed.png"
+IDR_PNG_CHAT_BOX       RCDATA "gui\\chat_box.png"
+IDR_PNG_BOTON_ENVIAR       RCDATA "gui\\boton_enviar.png"
+
+
