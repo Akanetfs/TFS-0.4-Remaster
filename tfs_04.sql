@@ -99,7 +99,7 @@ CREATE TABLE `accounts` (
 
 LOCK TABLES `accounts` WRITE;
 /*!40000 ALTER TABLE `accounts` DISABLE KEYS */;
-INSERT INTO `accounts` VALUES (7663270,'testing','dc724af18fbdd4e59189f5fe768a5f8311527050','',0,0,'brutalberserker@gmail.com','0',0,0,1,0,'',0,0,'','',0,'0',0,0,0,0,'',0);
+INSERT INTO `accounts` VALUES (7663270,'testing','dc724af18fbdd4e59189f5fe768a5f8311527050','',0,0,'','0',0,0,1,0,'',0,0,'','',0,'0',0,0,0,0,'',0);
 /*!40000 ALTER TABLE `accounts` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!50003 SET @saved_cs_client      = @@character_set_client */ ;
